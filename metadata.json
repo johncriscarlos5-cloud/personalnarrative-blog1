@@ -1,0 +1,6 @@
+{
+  "name": "Sunlit Margins — Grade 12 HUMSS Blog",
+  "description": "A personal blog and narrative journal by a Grade 12 HUMSS student featuring reflections, student life, and a core memory from La Union.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
